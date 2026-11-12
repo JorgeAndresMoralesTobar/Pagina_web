@@ -16,14 +16,23 @@
 
   const norm = (s) => String(s || "").trim().replace(/\s+/g, " ").toLowerCase();
 
+  // Supabase entrega como máximo 1000 filas por consulta: se pide por páginas hasta traerlas todas.
+  async function fetchAllRows(path, headers) {
+    const out = []; const PAGE = 1000;
+    for (let from = 0; from < 100000; from += PAGE) {
+      const res = await fetch(SUPABASE_URL + "/rest/v1/" + path, {
+        headers: Object.assign({}, headers, { "Range-Unit": "items", Range: from + "-" + (from + PAGE - 1) }),
+        cache: "no-store",
+      });
+      if (!res.ok) throw new Error("Supabase respondió " + res.status);
+      const rows = await res.json();
+      out.push(...rows);
+      if (rows.length < PAGE) break;
+    }
+    return out;
+  }
   async function fetchInventory() {
-    const url = SUPABASE_URL + "/rest/v1/products?select=*";
-    const res = await fetch(url, {
-      headers: { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY },
-      cache: "no-store",
-    });
-    if (!res.ok) throw new Error("Supabase respondió " + res.status);
-    return res.json();
+    return fetchAllRows("products?select=*&order=id", { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY });
   }
 
   const isUrl = (u) => /^https?:\/\//i.test(String(u || ""));
@@ -155,7 +164,7 @@
   async function pushNewProduct(prod, realStock) {
     const name = String(prod.name).trim();
     // si ya existe en la bodega (mismo nombre) no se duplica
-    const exist = await (await rest("GET", "products?select=id,name")).json();
+    const exist = await fetchAllRows("products?select=id,name&order=id", HEADERS);
     if (exist.some((r) => norm(r.name) === norm(name))) return "existe";
 
     const maxId = exist.reduce((m, r) => Math.max(m, Number(r.id) || 0), 0);
