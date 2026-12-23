@@ -5,7 +5,7 @@
 //   se guarda también en la bodega.
 // - La tienda NUNCA muestra cuántas unidades hay en la bodega: todos los productos
 //   aparecen como "En Stock / Disponible" (aunque la bodega tenga 0) para que el cliente los pida.
-// No borra productos y no toca el diseño.
+// - Quita de la tienda los productos borrados (o renombrados) en la bodega. No toca el diseño.
 (function () {
   const SUPABASE_URL = "https://apjxqtxxyctytybkkduc.supabase.co";
   const SUPABASE_KEY = "sb_publishable_zHSPfLOo02j4C3SIpxN7oA_m3YdnHcx"; // clave pública (la misma que usa la bodega)
@@ -94,6 +94,16 @@
     });
 
     let changed = false;
+    // La bodega manda: se quita de la tienda lo que ya no existe allí.
+    // (Si la respuesta llega vacía no se quita nada, por seguridad.)
+    if (byName.size > 0) {
+      for (let i = PRODUCTS.length - 1; i >= 0; i--) {
+        if (!byName.has(norm(PRODUCTS[i].name))) {
+          PRODUCTS.splice(i, 1);
+          changed = true;
+        }
+      }
+    }
     const seen = new Set();
     PRODUCTS.forEach((p) => {
       const r = byName.get(norm(p.name));

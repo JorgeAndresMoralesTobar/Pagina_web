@@ -11,7 +11,7 @@ const BASE_PRODUCTS = [
     "price": 87707.17,
     "oldPrice": 105248.59,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 46,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -178,7 +178,7 @@ const BASE_PRODUCTS = [
     "price": 2165.8,
     "oldPrice": 2598.96,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 170,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -345,7 +345,7 @@ const BASE_PRODUCTS = [
     "price": 131.5,
     "oldPrice": 157.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 114,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -373,48 +373,6 @@ const BASE_PRODUCTS = [
     "specs": [
       "Referencia de almacén: ART-0009",
       "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-010",
-    "name": "Sello Oring #6",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 139.23,
-    "oldPrice": 167.08,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 145,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 200,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0010",
-      "Disponibilidad en bodega: 200 unidades",
       "Línea: Sellos & O-Rings Industriales",
       "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
       "Control de calidad verificado"
@@ -513,7 +471,7 @@ const BASE_PRODUCTS = [
     "price": 154.7,
     "oldPrice": 185.64,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 58,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -630,7 +588,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-016",
     "name": "Sello Oring #12",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -681,7 +639,7 @@ const BASE_PRODUCTS = [
     "price": 185.64,
     "oldPrice": 222.77,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 182,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -849,7 +807,7 @@ const BASE_PRODUCTS = [
     "price": 216.58,
     "oldPrice": 259.9,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 126,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -1009,48 +967,6 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-025",
-    "name": "Sello Oring #21",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 309.4,
-    "oldPrice": 371.28,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 70,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 100,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0025",
-      "Disponibilidad en bodega: 100 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-026",
     "name": "Sello Oring #22",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -1185,7 +1101,7 @@ const BASE_PRODUCTS = [
     "price": 386.75,
     "oldPrice": 464.1,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 194,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -1260,7 +1176,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-031",
     "name": "Sello Oring #27",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -1353,7 +1269,7 @@ const BASE_PRODUCTS = [
     "price": 556.92,
     "oldPrice": 668.3,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 138,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -1381,48 +1297,6 @@ const BASE_PRODUCTS = [
     "specs": [
       "Referencia de almacén: ART-0033",
       "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-034",
-    "name": "Sello Oring #30",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 618.8,
-    "oldPrice": 742.56,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 169,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 100,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0034",
-      "Disponibilidad en bodega: 100 unidades",
       "Línea: Sellos & O-Rings Industriales",
       "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
       "Control de calidad verificado"
@@ -1521,7 +1395,7 @@ const BASE_PRODUCTS = [
     "price": 154.7,
     "oldPrice": 185.64,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 82,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -1549,48 +1423,6 @@ const BASE_PRODUCTS = [
     "specs": [
       "Referencia de almacén: ART-0037",
       "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-038",
-    "name": "Sello Oring #106",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 170.17,
-    "oldPrice": 204.2,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 113,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 200,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0038",
-      "Disponibilidad en bodega: 200 unidades",
       "Línea: Sellos & O-Rings Industriales",
       "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
       "Control de calidad verificado"
@@ -1689,7 +1521,7 @@ const BASE_PRODUCTS = [
     "price": 185.64,
     "oldPrice": 222.77,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 26,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -1857,7 +1689,7 @@ const BASE_PRODUCTS = [
     "price": 216.58,
     "oldPrice": 259.9,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 150,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -1890,7 +1722,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-046",
     "name": "Sello Oring #114",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -2025,7 +1857,7 @@ const BASE_PRODUCTS = [
     "price": 324.87,
     "oldPrice": 389.84,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 94,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -2193,7 +2025,7 @@ const BASE_PRODUCTS = [
     "price": 495.04,
     "oldPrice": 594.05,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 38,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -2361,7 +2193,7 @@ const BASE_PRODUCTS = [
     "price": 665.21,
     "oldPrice": 798.25,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 162,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -2437,216 +2269,6 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-059",
-    "name": "Sello Oring #127",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 758.03,
-    "oldPrice": 909.64,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 44,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0059",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-060",
-    "name": "Sello Oring #128",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 804.44,
-    "oldPrice": 965.33,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 75,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0060",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-061",
-    "name": "Sello Oring #129",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 835.38,
-    "oldPrice": 1002.46,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 106,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0061",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-062",
-    "name": "Sello Oring #130",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 897.26,
-    "oldPrice": 1076.71,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 137,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-062",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-{
-    "id": "art-063",
-    "name": "Sello Oring #201",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 247.52,
-    "oldPrice": 297.02,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 168,
-    "isFlashDeal": true,
-    "isBestSeller": true,
-    "isNew": false,
-    "stock": 200,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0063",
-      "Disponibilidad en bodega: 200 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-064",
     "name": "Sello Oring #202",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -2697,7 +2319,7 @@ const BASE_PRODUCTS = [
     "price": 278.46,
     "oldPrice": 334.15,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 50,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -2865,7 +2487,7 @@ const BASE_PRODUCTS = [
     "price": 371.28,
     "oldPrice": 445.54,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 174,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -3033,7 +2655,7 @@ const BASE_PRODUCTS = [
     "price": 510.51,
     "oldPrice": 612.61,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 118,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -3201,7 +2823,7 @@ const BASE_PRODUCTS = [
     "price": 665.21,
     "oldPrice": 798.25,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 62,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -3276,7 +2898,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-079",
     "name": "Sello Oring #217",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -3319,48 +2941,6 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-080",
-    "name": "Sello Oring #218",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 804.44,
-    "oldPrice": 965.33,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 155,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 200,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0080",
-      "Disponibilidad en bodega: 200 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-081",
     "name": "Sello Oring #219",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -3369,7 +2949,7 @@ const BASE_PRODUCTS = [
     "price": 835.38,
     "oldPrice": 1002.46,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 186,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -3445,258 +3025,6 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-083",
-    "name": "Sello Oring #221",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 959.14,
-    "oldPrice": 1150.97,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 68,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0083",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-084",
-    "name": "Sello Oring #222",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1021.02,
-    "oldPrice": 1225.22,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 99,
-    "isFlashDeal": false,
-    "isBestSeller": true,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0084",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-085",
-    "name": "Sello Oring #223",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1051.96,
-    "oldPrice": 1262.35,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 130,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0085",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-086",
-    "name": "Sello Oring #224",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1113.84,
-    "oldPrice": 1336.61,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 161,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0086",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-087",
-    "name": "Sello Oring #225",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1175.72,
-    "oldPrice": 1410.86,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 192,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0087",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-088",
-    "name": "Sello Oring #226",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1237.6,
-    "oldPrice": 1485.12,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 43,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": true,
-    "stock": 50,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0088",
-      "Disponibilidad en bodega: 50 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-089",
     "name": "Sello Oring #227",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -3705,7 +3033,7 @@ const BASE_PRODUCTS = [
     "price": 1299.48,
     "oldPrice": 1559.38,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 74,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -3781,54 +3109,12 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-091",
-    "name": "Sello Oring #229",
-    "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
-    "category": "sellos-orings",
-    "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1469.65,
-    "oldPrice": 1763.58,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 136,
-    "isFlashDeal": false,
-    "isBestSeller": true,
-    "isNew": false,
-    "stock": 50,
-    "provider": "Elkin Cardona Fabrica empaques",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1618764400608-9e7115eabb74?auto=format&fit=crop&w=800&q=80",
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para sellos & o-rings industriales. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Elkin Cardona Fabrica empaques.",
-    "specs": [
-      "Referencia de almacén: ART-0091",
-      "Disponibilidad en bodega: 50 unidades",
-      "Línea: Sellos & O-Rings Industriales",
-      "Distribuidor / Proveedor: Elkin Cardona Fabrica empaques",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-092",
     "name": "Sello Oring #230",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
     "category": "sellos-orings",
     "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1547.0,
+    "price": 1547,
     "oldPrice": 1856.4,
     "discount": "-17%",
     "rating": 4.7,
@@ -3873,7 +3159,7 @@ const BASE_PRODUCTS = [
     "price": 649.74,
     "oldPrice": 779.69,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 18,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -4041,7 +3327,7 @@ const BASE_PRODUCTS = [
     "price": 928.2,
     "oldPrice": 1113.84,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 142,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -4074,7 +3360,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-098",
     "name": "Sello Oring #316",
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
@@ -4206,10 +3492,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
     "category": "sellos-orings",
     "categoryName": "Sellos & O-Rings Industriales",
-    "price": 1547.0,
+    "price": 1547,
     "oldPrice": 1856.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 86,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -4377,7 +3663,7 @@ const BASE_PRODUCTS = [
     "price": 1980.16,
     "oldPrice": 2376.19,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 30,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -4545,7 +3831,7 @@ const BASE_PRODUCTS = [
     "price": 2475.2,
     "oldPrice": 2970.24,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 154,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -4710,10 +3996,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para sellos & o-rings industriales",
     "category": "sellos-orings",
     "categoryName": "Sellos & O-Rings Industriales",
-    "price": 3094.0,
+    "price": 3094,
     "oldPrice": 3712.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 98,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -4880,7 +4166,7 @@ const BASE_PRODUCTS = [
     "price": 1832.6,
     "oldPrice": 2199.12,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 42,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -4912,14 +4198,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-118",
     "name": "Arrancador",
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 6188.0,
-    "oldPrice": 6240.0,
+    "price": 6188,
+    "oldPrice": 6240,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 73,
@@ -4959,8 +4245,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 17017.0,
-    "oldPrice": 17160.0,
+    "price": 17017,
+    "oldPrice": 17160,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 104,
@@ -5000,8 +4286,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 4641.0,
-    "oldPrice": 4680.0,
+    "price": 4641,
+    "oldPrice": 4680,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 135,
@@ -5042,9 +4328,9 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 40531.4,
-    "oldPrice": 40872.0,
+    "oldPrice": 40872,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 166,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -5083,7 +4369,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 49813.4,
-    "oldPrice": 50232.0,
+    "oldPrice": 50232,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 17,
@@ -5165,7 +4451,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2998.8,
-    "oldPrice": 2808.0,
+    "oldPrice": 2808,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 79,
@@ -5206,9 +4492,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1999.2,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 110,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -5246,8 +4532,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 2499.0,
-    "oldPrice": 2340.0,
+    "price": 2499,
+    "oldPrice": 2340,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 141,
@@ -5288,7 +4574,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 999.6,
-    "oldPrice": 936.0,
+    "oldPrice": 936,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 172,
@@ -5370,9 +4656,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 999.6,
-    "oldPrice": 936.0,
+    "oldPrice": 936,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 54,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -5451,8 +4737,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 10829.0,
-    "oldPrice": 10920.0,
+    "price": 10829,
+    "oldPrice": 10920,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 116,
@@ -5492,8 +4778,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24157.0,
-    "oldPrice": 22620.0,
+    "price": 24157,
+    "oldPrice": 22620,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 147,
@@ -5533,10 +4819,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24157.0,
-    "oldPrice": 22620.0,
+    "price": 24157,
+    "oldPrice": 22620,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 178,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -5574,8 +4860,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24157.0,
-    "oldPrice": 22620.0,
+    "price": 24157,
+    "oldPrice": 22620,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 29,
@@ -5615,8 +4901,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24157.0,
-    "oldPrice": 22620.0,
+    "price": 24157,
+    "oldPrice": 22620,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 60,
@@ -5651,56 +4937,15 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-136",
-    "name": "Calabozo",
-    "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
-    "category": "herramientas-agro",
-    "categoryName": "Herramientas & Taller",
-    "price": 12376.0,
-    "oldPrice": 12480.0,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 91,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 9,
-    "provider": "Fernando Herrero",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para herramientas & taller. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Fernando Herrero.",
-    "specs": [
-      "Referencia de almacén: ART-0136",
-      "Disponibilidad en bodega: 9 unidades",
-      "Línea: Herramientas & Taller",
-      "Distribuidor / Proveedor: Fernando Herrero",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-137",
     "name": "Camisa de Acero 13x72",
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 24752.0,
-    "oldPrice": 24960.0,
+    "price": 24752,
+    "oldPrice": 24960,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 122,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -5738,8 +4983,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 23205.0,
-    "oldPrice": 23400.0,
+    "price": 23205,
+    "oldPrice": 23400,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 153,
@@ -5779,8 +5024,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 24752.0,
-    "oldPrice": 24960.0,
+    "price": 24752,
+    "oldPrice": 24960,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 184,
@@ -5814,14 +5059,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-140",
     "name": "Camisa de Acero 18x75",
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 30940.0,
-    "oldPrice": 31200.0,
+    "price": 30940,
+    "oldPrice": 31200,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 35,
@@ -5861,10 +5106,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 46410.0,
-    "oldPrice": 46800.0,
+    "price": 46410,
+    "oldPrice": 46800,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 66,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -5903,7 +5148,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1999.2,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 97,
@@ -5944,7 +5189,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 23786.67,
-    "oldPrice": 28544.0,
+    "oldPrice": 28544,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 128,
@@ -6028,7 +5273,7 @@ const BASE_PRODUCTS = [
     "price": 24736.53,
     "oldPrice": 29683.84,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 190,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -6067,7 +5312,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 10995.6,
-    "oldPrice": 10296.0,
+    "oldPrice": 10296,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 41,
@@ -6108,7 +5353,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 7330.4,
-    "oldPrice": 6864.0,
+    "oldPrice": 6864,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 72,
@@ -6189,10 +5434,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 58310.0,
-    "oldPrice": 54600.0,
+    "price": 58310,
+    "oldPrice": 54600,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 134,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -6230,8 +5475,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 74970.0,
-    "oldPrice": 70200.0,
+    "price": 74970,
+    "oldPrice": 70200,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 165,
@@ -6271,8 +5516,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 29988.0,
-    "oldPrice": 28080.0,
+    "price": 29988,
+    "oldPrice": 28080,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 16,
@@ -6312,8 +5557,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 29988.0,
-    "oldPrice": 28080.0,
+    "price": 29988,
+    "oldPrice": 28080,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 47,
@@ -6354,9 +5599,9 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 6652.1,
-    "oldPrice": 6708.0,
+    "oldPrice": 6708,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 78,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -6394,8 +5639,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 6188.0,
-    "oldPrice": 6240.0,
+    "price": 6188,
+    "oldPrice": 6240,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 109,
@@ -6435,8 +5680,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 6188.0,
-    "oldPrice": 6240.0,
+    "price": 6188,
+    "oldPrice": 6240,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 140,
@@ -6476,8 +5721,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 6188.0,
-    "oldPrice": 6240.0,
+    "price": 6188,
+    "oldPrice": 6240,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 171,
@@ -6517,10 +5762,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 129948.0,
-    "oldPrice": 131040.0,
+    "price": 129948,
+    "oldPrice": 131040,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 22,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -6559,7 +5804,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 2165.8,
-    "oldPrice": 2028.0,
+    "oldPrice": 2028,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 53,
@@ -6600,7 +5845,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 2332.4,
-    "oldPrice": 2184.0,
+    "oldPrice": 2184,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 84,
@@ -6684,7 +5929,7 @@ const BASE_PRODUCTS = [
     "price": 1341.25,
     "oldPrice": 1609.5,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 146,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -6716,14 +5961,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-162",
     "name": "Codo Galvanizado 1/2",
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1856.4,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 177,
@@ -6804,8 +6049,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 77350.0,
-    "oldPrice": 78000.0,
+    "price": 77350,
+    "oldPrice": 78000,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 59,
@@ -6845,10 +6090,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 100555.0,
-    "oldPrice": 101400.0,
+    "price": 100555,
+    "oldPrice": 101400,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 90,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -6886,8 +6131,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 1666.0,
-    "oldPrice": 1560.0,
+    "price": 1666,
+    "oldPrice": 1560,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 121,
@@ -7012,7 +6257,7 @@ const BASE_PRODUCTS = [
     "price": 2578.85,
     "oldPrice": 2600.52,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 34,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -7092,7 +6337,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 2668.58,
-    "oldPrice": 2691.0,
+    "oldPrice": 2691,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 96,
@@ -7176,7 +6421,7 @@ const BASE_PRODUCTS = [
     "price": 3024.38,
     "oldPrice": 3049.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 158,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -7296,8 +6541,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 1666.0,
-    "oldPrice": 1560.0,
+    "price": 1666,
+    "oldPrice": 1560,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 71,
@@ -7338,9 +6583,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1332.8,
-    "oldPrice": 1248.0,
+    "oldPrice": 1248,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 102,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -7379,7 +6624,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2665.6,
-    "oldPrice": 2496.0,
+    "oldPrice": 2496,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 133,
@@ -7420,7 +6665,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2832.2,
-    "oldPrice": 2652.0,
+    "oldPrice": 2652,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 164,
@@ -7461,7 +6706,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 3498.6,
-    "oldPrice": 3276.0,
+    "oldPrice": 3276,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 15,
@@ -7501,10 +6746,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 4998.0,
-    "oldPrice": 4680.0,
+    "price": 4998,
+    "oldPrice": 4680,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 46,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -7543,7 +6788,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 3498.6,
-    "oldPrice": 3276.0,
+    "oldPrice": 3276,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 77,
@@ -7584,7 +6829,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 3498.6,
-    "oldPrice": 3276.0,
+    "oldPrice": 3276,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 108,
@@ -7618,14 +6863,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-184",
     "name": "EMPAQUE PLANO TRANSPARENTE PVC X 1.000",
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 5997.6,
-    "oldPrice": 5616.0,
+    "oldPrice": 5616,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 139,
@@ -7666,9 +6911,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1166.2,
-    "oldPrice": 1092.0,
+    "oldPrice": 1092,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 170,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -7706,8 +6951,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 833.0,
-    "oldPrice": 780.0,
+    "price": 833,
+    "oldPrice": 780,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 21,
@@ -7783,47 +7028,6 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-188",
-    "name": "Pasador largo  38cm",
-    "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
-    "category": "herrajes-seguridad",
-    "categoryName": "Herrajes, Cerraduras & Manijas",
-    "price": 10875.41,
-    "oldPrice": 10966.8,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 83,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Maria gualfrando",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para herrajes, cerraduras & manijas. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Maria gualfrando.",
-    "specs": [
-      "Referencia de almacén: ART-0188",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Herrajes, Cerraduras & Manijas",
-      "Distribuidor / Proveedor: Maria gualfrando",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-189",
     "name": "Pasador largo  50cm",
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
@@ -7832,7 +7036,7 @@ const BASE_PRODUCTS = [
     "price": 12700.87,
     "oldPrice": 12807.6,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 114,
     "isFlashDeal": true,
     "isBestSeller": true,
@@ -7870,8 +7074,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 21658.0,
-    "oldPrice": 20280.0,
+    "price": 21658,
+    "oldPrice": 20280,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 145,
@@ -7911,8 +7115,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 33320.0,
-    "oldPrice": 31200.0,
+    "price": 33320,
+    "oldPrice": 31200,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 176,
@@ -7952,8 +7156,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 21658.0,
-    "oldPrice": 20280.0,
+    "price": 21658,
+    "oldPrice": 20280,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 27,
@@ -7993,10 +7197,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 66640.0,
-    "oldPrice": 62400.0,
+    "price": 66640,
+    "oldPrice": 62400,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 58,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -8034,8 +7238,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 23205.0,
-    "oldPrice": 23400.0,
+    "price": 23205,
+    "oldPrice": 23400,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 89,
@@ -8075,8 +7279,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 23205.0,
-    "oldPrice": 23400.0,
+    "price": 23205,
+    "oldPrice": 23400,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 120,
@@ -8116,8 +7320,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 27846.0,
-    "oldPrice": 28080.0,
+    "price": 27846,
+    "oldPrice": 28080,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 151,
@@ -8157,10 +7361,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 32487.0,
-    "oldPrice": 32760.0,
+    "price": 32487,
+    "oldPrice": 32760,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 182,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -8199,7 +7403,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1237.6,
-    "oldPrice": 1248.0,
+    "oldPrice": 1248,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 33,
@@ -8239,8 +7443,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 27846.0,
-    "oldPrice": 28080.0,
+    "price": 27846,
+    "oldPrice": 28080,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 64,
@@ -8275,56 +7479,15 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-200",
-    "name": "Hachuelas",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 9282.0,
-    "oldPrice": 9360.0,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 95,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Fernando Herrero",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Fernando Herrero.",
-    "specs": [
-      "Referencia de almacén: ART-0200",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Fernando Herrero",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-201",
     "name": "JUEGO HERRAJE DE DOS PIEZAS MAYOR DE 500 (TRAD)",
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1249.5,
-    "oldPrice": 1170.0,
+    "oldPrice": 1170,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 126,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -8404,7 +7567,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 5801.25,
-    "oldPrice": 5850.0,
+    "oldPrice": 5850,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 188,
@@ -8445,7 +7608,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 5801.25,
-    "oldPrice": 5850.0,
+    "oldPrice": 5850,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 39,
@@ -8479,7 +7642,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-205",
     "name": "Bocallave Inafer Cromo",
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
@@ -8488,7 +7651,7 @@ const BASE_PRODUCTS = [
     "price": 5089.63,
     "oldPrice": 5132.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 70,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -8644,179 +7807,15 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-209",
-    "name": "Letra A",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 194,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": true,
-    "stock": 44,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0209",
-      "Disponibilidad en bodega: 44 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-210",
-    "name": "Letra B",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 45,
-    "isFlashDeal": false,
-    "isBestSeller": true,
-    "isNew": false,
-    "stock": 23,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0210",
-      "Disponibilidad en bodega: 23 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-211",
-    "name": "Letra C",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 76,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 22,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0211",
-      "Disponibilidad en bodega: 22 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-212",
-    "name": "Letra O",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 107,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 24,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0212",
-      "Disponibilidad en bodega: 24 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-213",
     "name": "Llana Plastica Grande",
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
     "price": 11293.1,
-    "oldPrice": 11388.0,
+    "oldPrice": 11388,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 138,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -8855,7 +7854,7 @@ const BASE_PRODUCTS = [
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
     "price": 6961.5,
-    "oldPrice": 7020.0,
+    "oldPrice": 7020,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 169,
@@ -8980,7 +7979,7 @@ const BASE_PRODUCTS = [
     "price": 16695.22,
     "oldPrice": 16835.52,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 82,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -9144,7 +8143,7 @@ const BASE_PRODUCTS = [
     "price": 2054.42,
     "oldPrice": 2071.68,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 26,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -9299,7 +8298,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-225",
     "name": "Manija #1",
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
@@ -9308,7 +8307,7 @@ const BASE_PRODUCTS = [
     "price": 1956.96,
     "oldPrice": 1973.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 150,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -9347,7 +8346,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2397.85,
-    "oldPrice": 2418.0,
+    "oldPrice": 2418,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 181,
@@ -9388,7 +8387,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2397.85,
-    "oldPrice": 2418.0,
+    "oldPrice": 2418,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 32,
@@ -9470,9 +8469,9 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2668.58,
-    "oldPrice": 2691.0,
+    "oldPrice": 2691,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 94,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -9636,7 +8635,7 @@ const BASE_PRODUCTS = [
     "price": 4625.53,
     "oldPrice": 4664.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 38,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -9757,7 +8756,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 9978.15,
-    "oldPrice": 10062.0,
+    "oldPrice": 10062,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 131,
@@ -9798,9 +8797,9 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 1856.4,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 162,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -9839,7 +8838,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 1856.4,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 193,
@@ -9880,7 +8879,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 1856.4,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 44,
@@ -9921,7 +8920,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 5955.95,
-    "oldPrice": 6006.0,
+    "oldPrice": 6006,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 75,
@@ -9961,10 +8960,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
-    "price": 1547.0,
-    "oldPrice": 1560.0,
+    "price": 1547,
+    "oldPrice": 1560,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 106,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -10002,8 +9001,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
-    "price": 1547.0,
-    "oldPrice": 1560.0,
+    "price": 1547,
+    "oldPrice": 1560,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 137,
@@ -10037,14 +9036,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-243",
     "name": "HD 66 SATIN 128MM",
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2165.8,
-    "oldPrice": 2184.0,
+    "oldPrice": 2184,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 168,
@@ -10085,7 +9084,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 3403.4,
-    "oldPrice": 3432.0,
+    "oldPrice": 3432,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 19,
@@ -10125,10 +9124,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
-    "price": 3094.0,
-    "oldPrice": 3120.0,
+    "price": 3094,
+    "oldPrice": 3120,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 50,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -10166,8 +9165,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 10829.0,
-    "oldPrice": 10920.0,
+    "price": 10829,
+    "oldPrice": 10920,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 81,
@@ -10207,8 +9206,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 11662.0,
-    "oldPrice": 10920.0,
+    "price": 11662,
+    "oldPrice": 10920,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 112,
@@ -10248,8 +9247,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 11662.0,
-    "oldPrice": 10920.0,
+    "price": 11662,
+    "oldPrice": 10920,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 143,
@@ -10289,10 +9288,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 11662.0,
-    "oldPrice": 10920.0,
+    "price": 11662,
+    "oldPrice": 10920,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 174,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -10331,7 +9330,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 928.2,
-    "oldPrice": 936.0,
+    "oldPrice": 936,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 25,
@@ -10372,7 +9371,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 928.2,
-    "oldPrice": 936.0,
+    "oldPrice": 936,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 56,
@@ -10453,10 +9452,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 1547.0,
-    "oldPrice": 1560.0,
+    "price": 1547,
+    "oldPrice": 1560,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 118,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -10495,7 +9494,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1237.6,
-    "oldPrice": 1248.0,
+    "oldPrice": 1248,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 149,
@@ -10536,7 +9535,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2011.1,
-    "oldPrice": 2028.0,
+    "oldPrice": 2028,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 180,
@@ -10577,7 +9576,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1856.4,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 31,
@@ -10618,9 +9617,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2165.8,
-    "oldPrice": 2184.0,
+    "oldPrice": 2184,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 62,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -10649,375 +9648,6 @@ const BASE_PRODUCTS = [
       "Disponibilidad en bodega: 200 unidades",
       "Línea: Plomería & Conexiones PVC",
       "Distribuidor / Proveedor: Ramiro Foxy",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-258",
-    "name": "Numero #0",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 93,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 103,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0258",
-      "Disponibilidad en bodega: 103 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-259",
-    "name": "Numero #1",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 124,
-    "isFlashDeal": false,
-    "isBestSeller": true,
-    "isNew": false,
-    "stock": 103,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0259",
-      "Disponibilidad en bodega: 103 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-260",
-    "name": "Numero #2",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 155,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 54,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0260",
-      "Disponibilidad en bodega: 54 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-261",
-    "name": "Numero #3",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 186,
-    "isFlashDeal": true,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 69,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0261",
-      "Disponibilidad en bodega: 69 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-262",
-    "name": "Numero #4",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 37,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 60,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0262",
-      "Disponibilidad en bodega: 60 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-263",
-    "name": "Numero #5",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.8,
-    "reviewsCount": 68,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 116,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0263",
-      "Disponibilidad en bodega: 116 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-{
-    "id": "art-264",
-    "name": "Numero #7",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.7,
-    "reviewsCount": 99,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": true,
-    "stock": 86,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0264",
-      "Disponibilidad en bodega: 86 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-265",
-    "name": "Numero #8",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 130,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 128,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0265",
-      "Disponibilidad en bodega: 128 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-      "Control de calidad verificado"
-    ]
-  },
-  {
-    "id": "art-266",
-    "name": "Numero #9",
-    "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
-    "category": "ferreteria-industrial",
-    "categoryName": "Ferretería & Construcción",
-    "price": 2846.48,
-    "oldPrice": 2870.4,
-    "discount": "-17%",
-    "rating": 4.9,
-    "reviewsCount": 161,
-    "isFlashDeal": false,
-    "isBestSeller": true,
-    "isNew": false,
-    "stock": 128,
-    "provider": "Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para ferretería & construcción. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Jorge Marin y Gerardo Colcifones(ultimamente mas baratos).",
-    "specs": [
-      "Referencia de almacén: ART-0266",
-      "Disponibilidad en bodega: 128 unidades",
-      "Línea: Ferretería & Construcción",
-      "Distribuidor / Proveedor: Jorge Marin y Gerardo Colcifones(ultimamente mas baratos)",
       "Control de calidad verificado"
     ]
   },
@@ -11112,7 +9742,7 @@ const BASE_PRODUCTS = [
     "price": 5692.96,
     "oldPrice": 5740.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 74,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -11150,8 +9780,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
-    "price": 9282.0,
-    "oldPrice": 9360.0,
+    "price": 9282,
+    "oldPrice": 9360,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 105,
@@ -11192,7 +9822,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 10055.5,
-    "oldPrice": 10140.0,
+    "oldPrice": 10140,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 136,
@@ -11233,7 +9863,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 5801.25,
-    "oldPrice": 5850.0,
+    "oldPrice": 5850,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 167,
@@ -11274,9 +9904,9 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 5801.25,
-    "oldPrice": 5850.0,
+    "oldPrice": 5850,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 18,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -11314,8 +9944,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 9282.0,
-    "oldPrice": 9360.0,
+    "price": 9282,
+    "oldPrice": 9360,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 49,
@@ -11356,7 +9986,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2784.6,
-    "oldPrice": 2808.0,
+    "oldPrice": 2808,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 80,
@@ -11397,7 +10027,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2784.6,
-    "oldPrice": 2808.0,
+    "oldPrice": 2808,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 111,
@@ -11438,9 +10068,9 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2939.3,
-    "oldPrice": 2964.0,
+    "oldPrice": 2964,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 142,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -11479,7 +10109,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2784.6,
-    "oldPrice": 2808.0,
+    "oldPrice": 2808,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 173,
@@ -11520,7 +10150,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2939.3,
-    "oldPrice": 2964.0,
+    "oldPrice": 2964,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 24,
@@ -11561,7 +10191,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 2784.6,
-    "oldPrice": 2808.0,
+    "oldPrice": 2808,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 55,
@@ -11602,9 +10232,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1701.7,
-    "oldPrice": 1716.0,
+    "oldPrice": 1716,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 86,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -11725,7 +10355,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 4563.65,
-    "oldPrice": 4602.0,
+    "oldPrice": 4602,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 179,
@@ -11768,7 +10398,7 @@ const BASE_PRODUCTS = [
     "price": 2923.83,
     "oldPrice": 2948.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 30,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -11807,7 +10437,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 4563.65,
-    "oldPrice": 4602.0,
+    "oldPrice": 4602,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 61,
@@ -11841,7 +10471,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-287",
     "name": "Piña Plana Pequeña Hr",
     "subtitle": "Pieza técnica de alta calidad para herrajes, cerraduras & manijas",
@@ -11932,7 +10562,7 @@ const BASE_PRODUCTS = [
     "price": 1423.24,
     "oldPrice": 1435.2,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 154,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -12096,7 +10726,7 @@ const BASE_PRODUCTS = [
     "price": 1956.96,
     "oldPrice": 1973.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 98,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -12217,7 +10847,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 2939.3,
-    "oldPrice": 2964.0,
+    "oldPrice": 2964,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 191,
@@ -12258,9 +10888,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 2939.3,
-    "oldPrice": 2964.0,
+    "oldPrice": 2964,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 42,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -12298,8 +10928,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 20111.0,
-    "oldPrice": 20280.0,
+    "price": 20111,
+    "oldPrice": 20280,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 73,
@@ -12339,8 +10969,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 20111.0,
-    "oldPrice": 20280.0,
+    "price": 20111,
+    "oldPrice": 20280,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 104,
@@ -12380,8 +11010,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 20111.0,
-    "oldPrice": 20280.0,
+    "price": 20111,
+    "oldPrice": 20280,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 135,
@@ -12421,10 +11051,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 27846.0,
-    "oldPrice": 28080.0,
+    "price": 27846,
+    "oldPrice": 28080,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 166,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -12462,8 +11092,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 27846.0,
-    "oldPrice": 28080.0,
+    "price": 27846,
+    "oldPrice": 28080,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 17,
@@ -12503,8 +11133,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24752.0,
-    "oldPrice": 24960.0,
+    "price": 24752,
+    "oldPrice": 24960,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 48,
@@ -12544,8 +11174,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24752.0,
-    "oldPrice": 24960.0,
+    "price": 24752,
+    "oldPrice": 24960,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 79,
@@ -12579,16 +11209,16 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-305",
     "name": "Polea Plana 3\" Eje 3/4",
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 37128.0,
-    "oldPrice": 37440.0,
+    "price": 37128,
+    "oldPrice": 37440,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 110,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -12626,8 +11256,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 37128.0,
-    "oldPrice": 37440.0,
+    "price": 37128,
+    "oldPrice": 37440,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 141,
@@ -12752,7 +11382,7 @@ const BASE_PRODUCTS = [
     "price": 10496.4,
     "oldPrice": 10584.6,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 54,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -12916,7 +11546,7 @@ const BASE_PRODUCTS = [
     "price": 8539.44,
     "oldPrice": 8611.2,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 178,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -12996,7 +11626,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1166.2,
-    "oldPrice": 1092.0,
+    "oldPrice": 1092,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 60,
@@ -13037,7 +11667,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1166.2,
-    "oldPrice": 1092.0,
+    "oldPrice": 1092,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 91,
@@ -13080,7 +11710,7 @@ const BASE_PRODUCTS = [
     "price": 5399.03,
     "oldPrice": 5444.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 122,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -13118,8 +11748,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 27846.0,
-    "oldPrice": 28080.0,
+    "price": 27846,
+    "oldPrice": 28080,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 153,
@@ -13159,8 +11789,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 24752.0,
-    "oldPrice": 24960.0,
+    "price": 24752,
+    "oldPrice": 24960,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 184,
@@ -13200,8 +11830,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 58310.0,
-    "oldPrice": 54600.0,
+    "price": 58310,
+    "oldPrice": 54600,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 35,
@@ -13241,10 +11871,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 20111.0,
-    "oldPrice": 20280.0,
+    "price": 20111,
+    "oldPrice": 20280,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 66,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -13276,14 +11906,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-322",
     "name": "Recaton #4",
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 23205.0,
-    "oldPrice": 23400.0,
+    "price": 23205,
+    "oldPrice": 23400,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 97,
@@ -13323,8 +11953,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 6188.0,
-    "oldPrice": 6240.0,
+    "price": 6188,
+    "oldPrice": 6240,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 128,
@@ -13408,7 +12038,7 @@ const BASE_PRODUCTS = [
     "price": 1242.62,
     "oldPrice": 1253.06,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 190,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -13570,9 +12200,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 23127.65,
-    "oldPrice": 23322.0,
+    "oldPrice": 23322,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 134,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -13736,7 +12366,7 @@ const BASE_PRODUCTS = [
     "price": 26152.03,
     "oldPrice": 26371.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 78,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -13856,8 +12486,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 10829.0,
-    "oldPrice": 10920.0,
+    "price": 10829,
+    "oldPrice": 10920,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 171,
@@ -13900,7 +12530,7 @@ const BASE_PRODUCTS = [
     "price": 8284.19,
     "oldPrice": 8353.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 22,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -13939,7 +12569,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1779.05,
-    "oldPrice": 1794.0,
+    "oldPrice": 1794,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 53,
@@ -14062,9 +12692,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1779.05,
-    "oldPrice": 1794.0,
+    "oldPrice": 1794,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 146,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -14185,7 +12815,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 7270.9,
-    "oldPrice": 7332.0,
+    "oldPrice": 7332,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 59,
@@ -14225,10 +12855,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 15470.0,
-    "oldPrice": 15600.0,
+    "price": 15470,
+    "oldPrice": 15600,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 90,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -14266,8 +12896,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 18564.0,
-    "oldPrice": 18720.0,
+    "price": 18564,
+    "oldPrice": 18720,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 121,
@@ -14307,8 +12937,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 29393.0,
-    "oldPrice": 29640.0,
+    "price": 29393,
+    "oldPrice": 29640,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 152,
@@ -14349,7 +12979,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 4331.6,
-    "oldPrice": 4368.0,
+    "oldPrice": 4368,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 183,
@@ -14390,9 +13020,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 5878.6,
-    "oldPrice": 5928.0,
+    "oldPrice": 5928,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 34,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -14430,8 +13060,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
-    "price": 9282.0,
-    "oldPrice": 9360.0,
+    "price": 9282,
+    "oldPrice": 9360,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 65,
@@ -14472,7 +13102,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 3403.4,
-    "oldPrice": 3432.0,
+    "oldPrice": 3432,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 96,
@@ -14513,7 +13143,7 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 4950.4,
-    "oldPrice": 4992.0,
+    "oldPrice": 4992,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 127,
@@ -14554,9 +13184,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 8508.5,
-    "oldPrice": 8580.0,
+    "oldPrice": 8580,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 158,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -14720,7 +13350,7 @@ const BASE_PRODUCTS = [
     "price": 12731.81,
     "oldPrice": 12838.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 102,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -14758,8 +13388,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
     "category": "herramientas-agro",
     "categoryName": "Herramientas & Taller",
-    "price": 4641.0,
-    "oldPrice": 4680.0,
+    "price": 4641,
+    "oldPrice": 4680,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 133,
@@ -14841,7 +13471,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 8005.73,
-    "oldPrice": 8073.0,
+    "oldPrice": 8073,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 15,
@@ -14882,9 +13512,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1779.05,
-    "oldPrice": 1794.0,
+    "oldPrice": 1794,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 46,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -14923,7 +13553,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1779.05,
-    "oldPrice": 1794.0,
+    "oldPrice": 1794,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 77,
@@ -14964,7 +13594,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2629.9,
-    "oldPrice": 2652.0,
+    "oldPrice": 2652,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 108,
@@ -14998,7 +13628,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-364",
     "name": "Soporte 1 1/2\"",
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
@@ -15048,7 +13678,7 @@ const BASE_PRODUCTS = [
     "price": 3736.01,
     "oldPrice": 3767.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 170,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -15128,7 +13758,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 3790.15,
-    "oldPrice": 3822.0,
+    "oldPrice": 3822,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 52,
@@ -15169,7 +13799,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2668.59,
-    "oldPrice": 2691.0,
+    "oldPrice": 2691,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 83,
@@ -15209,10 +13839,10 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 9282.0,
-    "oldPrice": 9360.0,
+    "price": 9282,
+    "oldPrice": 9360,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 114,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -15376,7 +14006,7 @@ const BASE_PRODUCTS = [
     "price": 1330.42,
     "oldPrice": 1341.6,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 58,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -15415,7 +14045,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2088.45,
-    "oldPrice": 2106.0,
+    "oldPrice": 2106,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 89,
@@ -15455,8 +14085,8 @@ const BASE_PRODUCTS = [
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
-    "price": 3094.0,
-    "oldPrice": 3120.0,
+    "price": 3094,
+    "oldPrice": 3120,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 120,
@@ -15540,7 +14170,7 @@ const BASE_PRODUCTS = [
     "price": 4625.53,
     "oldPrice": 4664.4,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 182,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -15704,7 +14334,7 @@ const BASE_PRODUCTS = [
     "price": 7560.19,
     "oldPrice": 7623.72,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 126,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -15825,7 +14455,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 11563.81,
-    "oldPrice": 11661.0,
+    "oldPrice": 11661,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 39,
@@ -15868,7 +14498,7 @@ const BASE_PRODUCTS = [
     "price": 6582.47,
     "oldPrice": 6637.8,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 70,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -15900,7 +14530,7 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-386",
     "name": "Sosco Cuadrado Senciilo  3x3x2",
     "subtitle": "Pieza técnica de alta calidad para plomería & conexiones pvc",
@@ -15989,7 +14619,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 11563.81,
-    "oldPrice": 11661.0,
+    "oldPrice": 11661,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 163,
@@ -16030,9 +14660,9 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 4447.62,
-    "oldPrice": 4485.0,
+    "oldPrice": 4485,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 194,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -16071,7 +14701,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 4447.62,
-    "oldPrice": 4485.0,
+    "oldPrice": 4485,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 45,
@@ -16188,54 +14818,13 @@ const BASE_PRODUCTS = [
     ]
   },
   {
-    "id": "art-393",
-    "name": "Suela Curvia",
-    "subtitle": "Pieza técnica de alta calidad para herramientas & taller",
-    "category": "herramientas-agro",
-    "categoryName": "Herramientas & Taller",
-    "price": 10829.0,
-    "oldPrice": 10920.0,
-    "discount": "-17%",
-    "rating": 5.0,
-    "reviewsCount": 138,
-    "isFlashDeal": false,
-    "isBestSeller": false,
-    "isNew": false,
-    "stock": 0,
-    "provider": "Fernando Herrero",
-    "colors": [
-      {
-        "name": "Estándar Fabril",
-        "hex": "#475569"
-      },
-      {
-        "name": "Negro Mate",
-        "hex": "#1E293B"
-      }
-    ],
-    "sizes": [
-      "Medida Única / Estándar"
-    ],
-    "images": [
-      "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=800&q=80"
-    ],
-    "description": "Producto certificado de grado profesional para herramientas & taller. Fabricado con los más altos estándares de resistencia y durabilidad bajo especificaciones industriales de Fernando Herrero.",
-    "specs": [
-      "Referencia de almacén: ART-0393",
-      "Disponibilidad en bodega: 0 unidades",
-      "Línea: Herramientas & Taller",
-      "Distribuidor / Proveedor: Fernando Herrero",
-      "Control de calidad verificado"
-    ]
-  },
-  {
     "id": "art-394",
     "name": "Taco para Despulpadora",
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 154.7,
-    "oldPrice": 156.0,
+    "oldPrice": 156,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 169,
@@ -16276,7 +14865,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1701.7,
-    "oldPrice": 1716.0,
+    "oldPrice": 1716,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 20,
@@ -16317,7 +14906,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1701.7,
-    "oldPrice": 1716.0,
+    "oldPrice": 1716,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 51,
@@ -16358,9 +14947,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1624.3,
-    "oldPrice": 1638.0,
+    "oldPrice": 1638,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 82,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -16524,7 +15113,7 @@ const BASE_PRODUCTS = [
     "price": 441.83,
     "oldPrice": 445.54,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 26,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -16688,7 +15277,7 @@ const BASE_PRODUCTS = [
     "price": 1082.47,
     "oldPrice": 1091.57,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 150,
     "isFlashDeal": true,
     "isBestSeller": false,
@@ -16727,7 +15316,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 2784.6,
-    "oldPrice": 2808.0,
+    "oldPrice": 2808,
     "discount": "-17%",
     "rating": 4.9,
     "reviewsCount": 181,
@@ -16802,14 +15391,14 @@ const BASE_PRODUCTS = [
       "Control de calidad verificado"
     ]
   },
-{
+  {
     "id": "art-408",
     "name": "JUEGO TORNILLOS FIJADOR TANQUE MAYOR DE 500",
     "subtitle": "Pieza técnica de alta calidad para ferretería & construcción",
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1005.55,
-    "oldPrice": 1014.0,
+    "oldPrice": 1014,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 63,
@@ -16852,7 +15441,7 @@ const BASE_PRODUCTS = [
     "price": 8539.44,
     "oldPrice": 8611.2,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 94,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -16932,7 +15521,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1392.3,
-    "oldPrice": 1404.0,
+    "oldPrice": 1404,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 156,
@@ -16973,7 +15562,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1701.7,
-    "oldPrice": 1716.0,
+    "oldPrice": 1716,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 187,
@@ -17014,9 +15603,9 @@ const BASE_PRODUCTS = [
     "category": "ferreteria-industrial",
     "categoryName": "Ferretería & Construcción",
     "price": 1392.3,
-    "oldPrice": 1404.0,
+    "oldPrice": 1404,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 38,
     "isFlashDeal": false,
     "isBestSeller": true,
@@ -17096,7 +15685,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1856.4,
-    "oldPrice": 1872.0,
+    "oldPrice": 1872,
     "discount": "-17%",
     "rating": 4.8,
     "reviewsCount": 100,
@@ -17137,7 +15726,7 @@ const BASE_PRODUCTS = [
     "category": "plomeria-pvc",
     "categoryName": "Plomería & Conexiones PVC",
     "price": 1701.7,
-    "oldPrice": 1716.0,
+    "oldPrice": 1716,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 131,
@@ -17180,7 +15769,7 @@ const BASE_PRODUCTS = [
     "price": 506.26,
     "oldPrice": 510.5,
     "discount": "-17%",
-    "rating": 5.0,
+    "rating": 5,
     "reviewsCount": 162,
     "isFlashDeal": false,
     "isBestSeller": false,
@@ -17301,7 +15890,7 @@ const BASE_PRODUCTS = [
     "category": "herrajes-seguridad",
     "categoryName": "Herrajes, Cerraduras & Manijas",
     "price": 3248.79,
-    "oldPrice": 3276.0,
+    "oldPrice": 3276,
     "discount": "-17%",
     "rating": 4.7,
     "reviewsCount": 75,
