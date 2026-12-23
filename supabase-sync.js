@@ -32,7 +32,9 @@
     return out;
   }
   async function fetchInventory() {
-    return fetchAllRows("products?select=*&order=id", { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY });
+    // Catálogo público: solo nombre, precio de venta y foto (sin costos ni cantidades).
+    const res = await rest("POST", "rpc/tienda_catalogo", {});
+    return res.json();
   }
 
   const isUrl = (u) => /^https?:\/\//i.test(String(u || ""));
