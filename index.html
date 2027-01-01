@@ -212,6 +212,7 @@
           <button onclick="app.resetFilters()" class="ax-chip" title="Quitar filtros y búsqueda">Limpiar filtros</button>
           <button onclick="app.openAddProductModal()" class="admin-only hidden ax-chip">Añadir producto</button>
           <button onclick="app.openAdminModal()" class="admin-only hidden ax-chip">Gestionar catálogo</button>
+          <button onclick="catalogoPdf.open()" class="admin-only hidden ax-chip">Descargar catálogo PDF</button>
         </div>
       </div>
 
@@ -643,7 +644,7 @@
   </div>
 
   <!-- CHANGE PRODUCT IMAGE MODAL -->
-  <div id="change-image-modal" class="admin-only fixed inset-0 z-50 hidden overflow-y-auto">
+  <div id="change-image-modal" class="fixed inset-0 z-50 hidden overflow-y-auto">
     <div onclick="app.closeChangeImageModal()" class="fixed inset-0 bg-slate-950/70 backdrop-blur-md"></div>
     <div class="flex min-h-full items-center justify-center p-4">
       <div class="relative w-full max-w-lg bg-white rounded-3xl shadow-2xl p-6 sm:p-8 z-10">
@@ -798,7 +799,7 @@
   </div>
 
   <!-- ADMIN & EXPORT CATALOG MODAL -->
-  <div id="admin-modal" class="admin-only fixed inset-0 z-50 hidden overflow-y-auto">
+  <div id="admin-modal" class="fixed inset-0 z-50 hidden overflow-y-auto">
     <div onclick="app.closeAdminModal()" class="fixed inset-0 bg-slate-950/70 backdrop-blur-md"></div>
     <div class="flex min-h-full items-center justify-center p-4">
       <div class="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl p-6 sm:p-8 z-10">
@@ -882,5 +883,6 @@
   <script src="productos-extra.js"></script>
   <script src="app.js"></script>
   <script src="supabase-sync.js"></script>
+  <script src="catalogo-pdf.js"></script>
 </body>
 </html>
