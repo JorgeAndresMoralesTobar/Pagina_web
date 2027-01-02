@@ -10,13 +10,15 @@
   // El orden de las reglas importa: gana la primera que coincide.
   const RULES = [
     ["Sellos O-ring", /^sello oring/],
+    ["Forja y ornamentación", /^(buje (barril|bolillo|florero)|escudo |[oó]valo|lanza |piña |dalia|girasol|flor |manzanilla|cinco puntas|alas de|hoja |curva |poma )/],
+    ["Cintas de señalización", /^cinta /],
     ["Rejillas, soscos y sifones", /rejilla (sif|sosco|cafetera|contemp|vent)|sosco|^sif[oó]n|tragante/],
     ["Empaques, bujes y válvulas de pozuelo", /^empaque|^bujes|v[aá]lvula pozuelo|^moneda|^chupa/],
     ["Baño y grifería", /ducha|h20 stop|lavam|lavapl|tanque|herraje de dos|portapapel|tapa hueco/],
     ["Plomería y PVC", /^adap|^codo|uni[oó]n|^te |^niple|llave bola|cheque|granada|inserto|redu|racor|tap[oó]n (liso|macho)/],
     ["Soportes y cortineros", /cortinero|^soporte (\d|molino)|pied de amigo/],
     ["Rodachines y poleas", /rodachin|rin trailer|^polea/],
-    ["Cerrajería, manijas y herrajes", /manija|pasador|bisagra|bocallave|bollave|pechero|portachapa|gosne|^hd |^letra|^numero|^pi[ñn]a|lanza|guion|escudos/],
+    ["Cerrajería, manijas y herrajes", /manija|resorte|^bot[oó]n|pasador|bisagra|bocallave|bollave|pechero|portachapa|gosne|^hd |^letra|^numero|^pi[ñn]a|guion|escudos/],
     ["Estufas, fogón y planchas", /quemador|perillas|compuerta|^plana|plancha|pozuelo (cobre|combinado)/],
     ["Herramientas y agro", /hacha|cincel|patecabra|recat|sembrador|arrancador|bicheroqui|busarda|camisa|cinturon|despulp|llana|media ca|chipote/],
     ["Hogar, plásticos y eléctricos", /./],
