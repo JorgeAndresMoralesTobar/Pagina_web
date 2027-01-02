@@ -21,7 +21,7 @@
     const out = []; const PAGE = 1000;
     for (let from = 0; from < 100000; from += PAGE) {
       const res = await fetch(SUPABASE_URL + "/rest/v1/" + path, {
-        headers: Object.assign({}, headers, { "Range-Unit": "items", Range: from + "-" + (from + PAGE - 1) }),
+        headers: Object.assign({}, headers, sessionHeader(), { "Range-Unit": "items", Range: from + "-" + (from + PAGE - 1) }),
         cache: "no-store",
       });
       if (!res.ok) throw new Error("Supabase respondió " + res.status);
@@ -40,10 +40,16 @@
   const isUrl = (u) => /^https?:\/\//i.test(String(u || ""));
   const HEADERS = { apikey: SUPABASE_KEY, Authorization: "Bearer " + SUPABASE_KEY, "Content-Type": "application/json" };
 
+  // Para guardar cambios, la bodega exige la sesión del administrador.
+  function sessionHeader() {
+    const t = localStorage.getItem("aura_admin_token");
+    return t ? { "x-app-token": t } : {};
+  }
+
   async function rest(method, path, body, extra) {
     const res = await fetch(SUPABASE_URL + "/rest/v1/" + path, {
       method: method,
-      headers: Object.assign({}, HEADERS, extra || {}),
+      headers: Object.assign({}, HEADERS, sessionHeader(), extra || {}),
       body: body ? JSON.stringify(body) : undefined,
     });
     if (!res.ok) {

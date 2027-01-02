@@ -25,8 +25,9 @@ class StoreApp {
   }
 
   // --- CONTROL DE VISIBILIDAD Y SESIÓN ADMIN ---
+  // La sesión la valida la bodega (Supabase): aquí no hay usuarios ni contraseñas.
   isAdmin() {
-    return localStorage.getItem('aura_admin_session') === 'true';
+    return !!localStorage.getItem('aura_admin_token');
   }
 
   updateAdminUI() {
@@ -41,24 +42,92 @@ class StoreApp {
     });
   }
 
-  loginAdmin() {
-    const user = prompt("Acceso Administrador\nIngrese Usuario:");
-    const pass = prompt("Acceso Administrador\nIngrese Contraseña:");
+  async adminRpc(fn, body) {
+    const key = 'sb_publishable_zHSPfLOo02j4C3SIpxN7oA_m3YdnHcx'; // clave pública
+    const res = await fetch('https://apjxqtxxyctytybkkduc.supabase.co/rest/v1/rpc/' + fn, {
+      method: 'POST',
+      headers: { apikey: key, Authorization: 'Bearer ' + key, 'Content-Type': 'application/json' },
+      body: JSON.stringify(body)
+    });
+    if (!res.ok) throw new Error('Supabase respondió ' + res.status);
+    return res.json();
+  }
 
-    if (user === "admin" && pass === "admin123") {
-      localStorage.setItem('aura_admin_session', 'true');
-      this.updateAdminUI();
-      this.renderProducts(); // Re-renderiza para mostrar las cámaras de edición
-      this.showToast("Modo Administrador", "Herramientas de edición activadas.", "success");
-    } else {
-      alert("Usuario o contraseña incorrectos.");
+  setAdminSession(token) {
+    if (token) localStorage.setItem('aura_admin_token', token);
+    else localStorage.removeItem('aura_admin_token');
+    this.updateAdminUI();
+    this.renderProducts(); // muestra u oculta las cámaras de edición
+    this.refreshIcons();
+  }
+
+  loginAdmin() {
+    if (document.getElementById('login-dialog')) return;
+    const box = document.createElement('div');
+    box.id = 'login-dialog';
+    box.style.cssText = 'position:fixed;inset:0;z-index:80;background:rgba(2,6,23,.65);display:flex;align-items:center;justify-content:center;padding:16px';
+    const field = 'width:100%;border:1px solid #d1d5db;border-radius:12px;padding:10px 12px;margin-bottom:10px;font-size:16px';
+    box.innerHTML =
+      '<form style="background:#fff;border-radius:20px;padding:24px;width:100%;max-width:340px;color:#111827">' +
+      '<h3 style="font-size:18px;font-weight:800;margin-bottom:4px">Acceso administrador</h3>' +
+      '<p style="font-size:13px;color:#6b7280;margin-bottom:14px">Usa tu usuario y contraseña de la bodega.</p>' +
+      '<input name="user" placeholder="Usuario" autocomplete="username" autocapitalize="none" required style="' + field + '">' +
+      '<input name="pass" type="password" placeholder="Contraseña" autocomplete="current-password" required style="' + field + '">' +
+      '<p role="alert" style="font-size:12px;color:#d93042;min-height:18px;margin-bottom:8px"></p>' +
+      '<div style="display:flex;gap:8px;justify-content:flex-end">' +
+      '<button type="button" class="ax-chip">Cancelar</button>' +
+      '<button type="submit" class="ax-btn ax-btn--blue">Entrar</button></div></form>';
+    document.body.appendChild(box);
+
+    const form = box.querySelector('form');
+    const error = box.querySelector('[role=alert]');
+    const submit = box.querySelector('[type=submit]');
+    box.querySelector('[type=button]').onclick = () => box.remove();
+    form.elements.user.focus();
+    form.onsubmit = async (ev) => {
+      ev.preventDefault();
+      submit.disabled = true;
+      error.textContent = '';
+      try {
+        const r = await this.adminRpc('app_login', {
+          p_username: form.elements.user.value.trim(),
+          p_password: form.elements.pass.value
+        });
+        if (!r || !r.token) {
+          error.textContent = 'Usuario o contraseña incorrectos.';
+        } else if (r.role !== 'admin') {
+          await this.adminRpc('app_logout', { p_token: r.token });
+          error.textContent = 'Ese usuario no es administrador.';
+        } else {
+          box.remove();
+          this.setAdminSession(r.token);
+          this.showToast('Modo Administrador', 'Herramientas de edición activadas.', 'success');
+          return;
+        }
+      } catch (e) {
+        error.textContent = 'No se pudo entrar. Revisa tu conexión.';
+      }
+      submit.disabled = false;
+    };
+  }
+
+  // Al abrir la página se comprueba que la sesión guardada siga siendo válida.
+  async checkAdminSession() {
+    localStorage.removeItem('aura_admin_session'); // acceso antiguo, ya no vale
+    const token = localStorage.getItem('aura_admin_token');
+    if (!token) return;
+    try {
+      const me = await this.adminRpc('app_whoami', { p_token: token });
+      if (!me || me.role !== 'admin') this.setAdminSession(null);
+    } catch (e) {
+      console.warn('No se pudo comprobar la sesión:', e.message);
     }
   }
 
   logoutAdmin() {
-    localStorage.removeItem('aura_admin_session');
-    this.updateAdminUI();
-    this.renderProducts(); // Re-renderiza para ocultar las cámaras de edición
+    const token = localStorage.getItem('aura_admin_token');
+    if (token) this.adminRpc('app_logout', { p_token: token }).catch(() => {});
+    this.setAdminSession(null);
     this.showToast("Sesión Cerrada", "Modo cliente activo. Herramientas ocultas.", "info");
   }
 
@@ -87,7 +156,8 @@ class StoreApp {
     this.updateRegionDisplay();
     this.setupEventListeners();
     this.startFlashCountdown();
-    this.updateAdminUI(); // <--- AÑADIR ESTA LÍNEA AQUÍ
+    this.updateAdminUI();
+    this.checkAdminSession();
     this.refreshIcons();
   }
 
